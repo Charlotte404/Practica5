@@ -77,7 +77,7 @@ Un cop s'ha completat el recorregut per totes les adreces, el programa indica si
 
 ### **Sortida per consola del programa**
 
-![P5A_Imatge_sortida](./Screenshot%20at%202026-04-07%2018-29-34.png)
+<img width="1600" height="900" alt="Screenshot at 2026-04-07 18-29-34" src="https://github.com/user-attachments/assets/b203cd16-635b-4ed5-aedc-da191bc69bfb" />
 
 <div style="page-break-after: always;"></div>
 
